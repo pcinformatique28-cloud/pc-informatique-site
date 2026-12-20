@@ -1,4 +1,4 @@
-const CACHE_NAME = "pc-informatique-v1795255836";
+const CACHE_NAME = "pc-informatique-v1795255837";
 const CORE_ASSETS = ["./guide-widget.js", 
   "./index.html",
   "./images/icon-192.png",

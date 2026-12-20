@@ -22,3 +22,4 @@ theme_*.py
 apply_*.sh
 patch-*.mjs
 notif-admin.html
+.bak-affichage-*
