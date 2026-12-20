@@ -1,8 +1,8 @@
 (function(){
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');}
-  var ORDER=['gsc','neoferme','aneg','lework','mage','ambi','malaga','lav','troc','bijou','pc','gfc'];
-  var KEYS=[['gsc',['gabonsport','sportconnect','gsc']],['gfc',['football','gfc']],['neoferme',['neoferme']],['aneg',['aneg']],['lework',['work']],['mage',['mage']],['ambi',['ambi']],['malaga',['malaga']],['lav',['lav']],['troc',['troc']],['bijou',['bijou']],['pc',['pcinfo']]];
-  var SEL={gsc:'#card-gsc, .card.gsc',gfc:'#card-gfc, .card.gfc',pc:'.card.pcinfo-self',neoferme:'#card-neoferme',aneg:'#card-aneg',lework:'#card-lework',mage:'#card-mage',ambi:'#card-ambi',malaga:'#card-malaga',lav:'#card-lav',troc:'#card-troc',bijou:'#card-bijou'};
+  var ORDER=['gsc','neoferme','aneg','lework','mage','ambi','malaga','lav','troc','bijou','pc','gfc','rhc'];
+  var KEYS=[['rhc',['rhconnect']],['gsc',['gabonsport','sportconnect','gsc']],['gfc',['football','gfc']],['neoferme',['neoferme']],['aneg',['aneg']],['lework',['work']],['mage',['mage']],['ambi',['ambi']],['malaga',['malaga']],['lav',['lav']],['troc',['troc']],['bijou',['bijou']],['pc',['pcinfo']]];
+  var SEL={gsc:'#card-gsc, .card.gsc',gfc:'#card-gfc, .card.gfc',pc:'.card.pcinfo-self',neoferme:'#card-neoferme',aneg:'#card-aneg',lework:'#card-lework',mage:'#card-mage',ambi:'#card-ambi',malaga:'#card-malaga',lav:'#card-lav',troc:'#card-troc',bijou:'#card-bijou',rhc:'#card-rhc'};
   function nameOf(it){var im=it.querySelector('img'),sp=it.querySelector('.pn');return (sp&&sp.textContent)||(im&&(im.alt||im.title))||it.getAttribute('title')||'';}
   function hay(it){var im=it.querySelector('img'),s=nameOf(it);if(im&&im.src&&im.src.indexOf('data:')!==0)s+=' '+im.src.split('/').pop();return norm(s);}
   function keyOf(it,idx){
