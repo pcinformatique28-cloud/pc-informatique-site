@@ -41,6 +41,11 @@
     x.onclick=close;o.addEventListener('click',function(e){if(e.target===o)close();});
   }
   function build(w,uniq){
+    /* LOGOS-AJOUTES : affichés même sans fiche partenaire */
+    [['BÂTIR 241','images/logo-batir241.png','batir'],['Chantier Conquérant','images/logo-chantier.png','conquerant']].forEach(function(a){
+      if(uniq.some(function(it){return norm(nameOf(it)).indexOf(a[2])>-1;}))return;
+      var d=document.createElement('div'),i=document.createElement('img');i.src=a[1];i.alt=a[0];d.appendChild(i);uniq.push(d);
+    });
     var box=document.createElement('div'),g=document.createElement('div');
     box.className='apps-grid-box';g.className='apps-grid';
     uniq.forEach(function(it,idx){
