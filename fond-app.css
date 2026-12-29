@@ -519,3 +519,20 @@ html.apps-pre .card:has(.card){
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @supports (-webkit-touch-callout:none){html nav:not(.d-links){padding-top:calc(2px + var(--sat))!important}html .drawer::before{content:"";display:block;height:var(--sat)}input,select,textarea{font-size:max(16px,1em)}}
 
+
+/* === GRILLE-CENTREE === */
+html body .apps-grid-box{
+  box-sizing:border-box !important;
+  width:min(95vw,520px) !important; max-width:none !important;
+  margin-left:calc(50% - min(47.5vw,260px)) !important; margin-right:0 !important;
+  padding:22px 14px !important;
+}
+html body .apps-grid{
+  display:flex !important; flex-wrap:wrap !important;
+  justify-content:center !important; gap:20px 12px !important;
+}
+html body .apps-grid .apps-tile{
+  flex:0 0 calc((100% - 36px) / 4) !important;
+  width:calc((100% - 36px) / 4) !important; max-width:none !important;
+  height:auto !important; aspect-ratio:1/1; margin:0 !important;
+}
